@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171c">
+<title>Privacy Policy — Antipererabotka</title>
+<meta name="description" content="Privacy policy for the Antipererabotka app. Data stays on your computer; the app does not connect to the internet.">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../../en/"><img src="../../assets/icon.svg" width="28" height="28" alt="">Antipererabotka</a>
+    <nav class="lang" aria-label="Site language">
+      <a href="../" lang="ru">Русский</a>
+      <a href="./" lang="en" aria-current="page">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <h1>Privacy Policy for Antipererabotka</h1>
+  <p class="meta">App version: 1.0.0.0. Date: December 7, 2026. Developer: [name as in Partner Center]. Contact: address coming soon.</p>
+
+  <section>
+    <h2>In short</h2>
+    <p>Antipererabotka works only on your computer. It does not connect to the internet, does not send data to the developer or third parties, and does not require an account.</p>
+  </section>
+
+  <section>
+    <h2>What data is stored and where</h2>
+    <p>All files are in <code>%LOCALAPPDATA%\antipererabotka</code>. The test profile writes to the <code>test</code> subfolder.</p>
+    <table class="policy-table">
+      <thead>
+        <tr><th>File</th><th>Contents</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="File"><code>config.json</code></td>
+          <td data-label="Contents">Settings, language, your text edits and the SHA-256 hash of the USB key. The key itself is not stored in this file</td>
+          <td data-label="Purpose">Operation of the app</td>
+        </tr>
+        <tr>
+          <td data-label="File"><code>antipererabotka.sqlite3</code></td>
+          <td data-label="Contents">Event journal: time and type of events (break shown, water drunk, break snoozed, lock, unlock, sleep, media paused, break postponed because of a call, start, settings change, AI mode). Totals of active time and the app state</td>
+          <td data-label="Purpose">Statistics and the daily report</td>
+        </tr>
+        <tr>
+          <td data-label="File"><code>error.log</code></td>
+          <td data-label="Contents">Error messages and tracebacks; may contain file paths on your computer</td>
+          <td data-label="Purpose">Diagnostics</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The journal contains no keystrokes, screen content, window titles, file names or media content.</p>
+    <p>The journal is not cleaned up automatically; it grows until you delete it.</p>
+  </section>
+
+  <section>
+    <h2>USB key</h2>
+    <p>The key for lifting the night lock is created in Settings and written to a flash drive as the file <code>antipererabotka.key</code>. Only a hash of the key is kept on the computer. Anyone with the flash drive can lift the night lock, so keep it separate.</p>
+  </section>
+
+  <section>
+    <h2>Webcam</h2>
+    <ul>
+      <li>The camera is used only on the break screen, and only if "Pause the break timer while you are at the screen (webcam)" is on. It is on by default; you can turn it off in Settings.</li>
+      <li>Frames are processed in memory to detect a face. Images and video are not written to disk and are not sent anywhere.</li>
+      <li>If there is no camera or another program is using it, the app works by timer alone.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>AI tools at night</h2>
+    <ul>
+      <li>If the "AI works at night" mode is on (on by default), from 01:45 to 08:00 the app checks every 15 seconds whether programs from its AI tools list are running, and how much processor time and disk activity they use. The default list is claude.exe, Code.exe, codex.exe and Antigravity.exe. node.exe and python.exe count only if their command line mentions AI.</li>
+      <li>These measurements are not stored. Program names go to the journal only when you tick "AI is working in the background" in the bedtime report and when that mode starts.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Calls</h2>
+    <p>To avoid showing a break during a call, the app reads the Windows access log for the microphone and the webcam from the registry: which programs are using them right now. Program names and access history are not stored. The journal records only the fact that a break was postponed because of a call. The app does not record call audio or video.</p>
+  </section>
+
+  <section>
+    <h2>Keyboard and mouse</h2>
+    <p>The app only knows the time of the last input, to detect idle time. Keystrokes are not recorded. During breaks and locks it blocks the Windows key, Alt+Tab, Alt+F4, Alt+Esc and Ctrl+Esc; it does not read or store other input.</p>
+  </section>
+
+  <section>
+    <h2>Media</h2>
+    <p>During breaks and locks the app pauses Windows media sessions that report playing audio or video. Titles and content are not read or stored. The journal records only the number of sessions paused.</p>
+  </section>
+
+  <section>
+    <h2>Network and third parties</h2>
+    <ul>
+      <li>The app does not connect to the internet and does not send anything.</li>
+      <li>It contains no advertising, analytics or third-party services.</li>
+      <li>Microsoft Store and Windows keep their own installation and crash statistics under their own policies; the app does not affect them.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Storage and deletion</h2>
+    <ul>
+      <li>Data stays on your computer until you delete it.</li>
+      <li>To clear the journal, close the app and delete <code>antipererabotka.sqlite3</code>. To remove everything, delete the folder <code>%LOCALAPPDATA%\antipererabotka</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your choices</h2>
+    <ul>
+      <li>Turn off the webcam check and the "AI works at night" mode in Settings.</li>
+      <li>Delete the journal or the data folder.</li>
+      <li>Uninstall the app from Windows Settings.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>If the app starts collecting other data or connecting to the internet, this policy will be updated before that version is released.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../../en/">Home page</a></p>
+  </div>
+</footer>
+</body>
+</html>
